@@ -19,7 +19,7 @@ from aiogram.types import (
 # НАСТРОЙКИ
 # ============================================================
 
-BOT_TOKEN = "8797524400:AAGC45ld5yOGIwWpSEQ7Ru76cpiBQjmMjpU"
+BOT_TOKEN = "MYBOT_TOKEN"
 
 # Telegram ID ROOT-пользователей
 ROOT_IDS = {
